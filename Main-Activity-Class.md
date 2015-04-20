@@ -11,9 +11,7 @@ Attributes:
 
 Functions:
 * protected void onCreate(Bundle savedInstanceState)
-fhdvbsdfgdbs
 * protected void onResume()
-fgbsdabgdb
 * protected void onPause()
 * public void onAddBudgetClick(View view)
 * public void onEditClick(View view)
