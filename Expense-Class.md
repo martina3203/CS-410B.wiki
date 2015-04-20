@@ -1,5 +1,6 @@
 The Expense class is used to hold the information involving various expenses. Expenses are used within the budget.
-These expenses are stored in a SQL database under the same name as the budget.
+These expenses are stored in a SQL database under the same name as the budget.  
+
 The Expense class has these attributes:
 * name = String. This is the name of the expense.
 * currentValue = Float. This is the current value in the expense.
