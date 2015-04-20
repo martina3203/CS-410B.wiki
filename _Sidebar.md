@@ -1,3 +1,3 @@
 Class Documentation
-* budget
-* expense
+* [Budget](https://github.com/martina3203/CS-410B/wiki/Budget-Class)
+* Expense
