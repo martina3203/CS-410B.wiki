@@ -10,13 +10,13 @@ Attributes:
 * selectedItemInListPosition = Integer.  The position of a selected item in the listView.
 
 Functions:
-* protected void onCreate(Bundle savedInstanceState)
-* protected void onResume()
-* protected void onPause()
-* public void onAddBudgetClick(View view)
-* public void onEditClick(View view)
-* public void onDeleteClick(View view)
-* protected void onActivityResult
-* private void registerClick()
+* protected void onCreate(Bundle savedInstanceState) - Initializes the activity and sets the UI.
+* protected void onResume() - Defines performance upon resuming the activity.
+* protected void onPause() - Defines performance when pausing the activity.
+* public void onAddBudgetClick(View view) - Called when add new budget button is clicked.  Sends user to newBudgetActivity.
+* public void onEditClick(View view) - Called when edit budget is clicked.  Sends user to budgetOverviewActivity.
+* public void onDeleteClick(View view) - Deletes selected budget in the list and updates listView and database.
+* protected void onActivityResult() - Does nothing at the moment.
+* private void registerClick() - Registers what item in the list is clicked on.  Also handles highlighting of the items .
 * public boolean onCreateOptionsMenu(Menu menu)
 * public boolean onOptionsItemSelected(MenuItem item)
