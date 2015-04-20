@@ -10,13 +10,15 @@ Attributes:
 * selectedItemInListPosition = Integer.  The position of a selected item in the listView.
 
 Functions:
-protected void onCreate(Bundle savedInstanceState)
-protected void onResume()
-protected void onPause()
-public void onAddBudgetClick(View view)
-public void onEditClick(View view)
-public void onDeleteClick(View view)
-protected void onActivityResult
-private void registerClick()
-public boolean onCreateOptionsMenu(Menu menu)
-public boolean onOptionsItemSelected(MenuItem item)
+* protected void onCreate(Bundle savedInstanceState)
+fhdvbsdfgdbs
+* protected void onResume()
+fgbsdabgdb
+* protected void onPause()
+* public void onAddBudgetClick(View view)
+* public void onEditClick(View view)
+* public void onDeleteClick(View view)
+* protected void onActivityResult
+* private void registerClick()
+* public boolean onCreateOptionsMenu(Menu menu)
+* public boolean onOptionsItemSelected(MenuItem item)
