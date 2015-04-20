@@ -1,0 +1,1 @@
+This page displays various information about a selected budget.  The user can see a list of expenses in the budget as well as how much money they can still use.
