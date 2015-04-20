@@ -1,3 +1,4 @@
 Class Documentation
 * [Budget](https://github.com/martina3203/CS-410B/wiki/Budget-Class)
 * [Expense](https://github.com/martina3203/CS-410B/wiki/Expense-Class)
+*[Main Activity](https://github.com/martina3203/CS-410B/wiki/Main-Activity-Class)
