@@ -20,3 +20,11 @@ Attributes:
 * builder - AlertDialog.Builder.  Used to set up dialog boxes.
 
 Functions:
+* protected void onCreate(Bundle savedInstanceState) - Initializes the activity and sets the UI.
+* public void onAddItemClick(View view) - Calls addExpense() if all fields are filled.
+* public void onPriceClick(View view) - Searches Amazon for the item specified in newItemNameTextEdit.  Fails if newItemNameTextEdit is empty.
+* private void findPriorityChoice() - Gets the selected value from the dropdown menu.
+* public void addExpense() - Adds new expense to database using values specified in edit texts.
+* public void overbudgetAlert() - Displays dialog box telling the user they are going overbudget if the new item will cause them to go overbudget.
+* public boolean onCreateOptionsMenu(Menu menu)
+* public boolean onOptionsItemSelected(MenuItem item)
