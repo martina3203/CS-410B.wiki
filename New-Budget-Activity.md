@@ -8,7 +8,7 @@ Attributes:
 * newBudgetTotalTextEdit - EditText.  This is where the user specifies the budget amount.
 * theDatabase - DatabaseAcdess.  Used to access the database.
 * currencyFormat - NumberFormat.  
-* builder - AlertDialog.Builder.  Used to build dialog boxes
+* builder - AlertDialog.Builder.  Used to build dialog boxes.
 
 Functions:
 * public newBudgetActivity() - Constructor.
