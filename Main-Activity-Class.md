@@ -18,5 +18,3 @@ Functions:
 * public void onDeleteClick(View view) - Deletes selected budget in the list and updates listView and database.
 * protected void onActivityResult() - Does nothing at the moment.
 * private void registerClick() - Registers what item in the list is clicked on.  Also handles highlighting of the items .
-* public boolean onCreateOptionsMenu(Menu menu)
-* public boolean onOptionsItemSelected(MenuItem item)
