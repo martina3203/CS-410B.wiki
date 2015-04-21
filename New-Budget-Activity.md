@@ -14,4 +14,3 @@ Functions:
 * public newBudgetActivity() - Constructor.
 * public void onCreate(Bundle savedInstanceState) - Initializes activity and sets UI.
 * public void onAddBudgetClick(View view) - Adds budget to database with user specified values.
-* public boolean onOptionsItemSelected(MenuItem item)
