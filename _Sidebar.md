@@ -6,3 +6,4 @@ Class Documentation
 * [Budget Overview Activity](https://github.com/martina3203/CS-410B/wiki/Budget-Overview-Activity)
 * [New Item Activity](https://github.com/martina3203/CS-410B/wiki/New-Item-Activity)
 * [Item Overview Activity](https://github.com/martina3203/CS-410B/wiki/Item-Overview-Activity)
+* [Edit Item Activity](https://github.com/martina3203/CS-410B/wiki/Edit-Item-Activity)
