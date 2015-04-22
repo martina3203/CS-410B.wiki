@@ -19,3 +19,9 @@ Attributes:
 * selectedSpinner - String.  Holds selected value from dropdown list.
 * builder - AlertDialog.Builder.  Used to build dialog boxes.
 * values - String Array. Holds values to display in the dropdown priority menu.
+
+Functions:
+public editItemActivity() - Constructor.
+protected void onCreate(Bundle savedInstanceState) - Initializes the activity and sets the UI.
+private void findPriorityChoice() - Gets the selected priority value from the dropdown menu.
+public void onFinishClick(View view) - Updates current expense with new values entered by the user.
