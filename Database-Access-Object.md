@@ -53,8 +53,8 @@ Based on the input, converts the string to a valid SQL name. If the name is of v
   
 Class Attributes:  
 * budgetDatabaseHelper theHelper:  
-a Database helper that contains the connection to the database we read and write to.  
+A Database helper that contains the connection to the database we read and write to.  
 
 * SQLiteDatabase theDatabase:  
-the actual database.  
+The actual database we read and write from.  
 
