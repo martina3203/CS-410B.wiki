@@ -6,7 +6,7 @@ Class Methods:
 * Standard Constructor(Context):    
 Initializes the Database Helper  
   
-* public void open():
+* public void open():  
 Grabs a writable database from the Helper.  
 
 * public void closeDatabase():  
