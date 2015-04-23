@@ -2,7 +2,7 @@ This class inherits from SQLiteOpenHelper and functions in the creation and upgr
 * Database File Name in the Android directory
 * Database Creation SQL Statement used to create the initial database on first run.
 * Column Names across the Budget and Expense tables
-** Yes
+* * Yes
 
 Class Methods:
 Default Constructor
