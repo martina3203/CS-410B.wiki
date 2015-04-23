@@ -52,7 +52,9 @@ Based on the expense table name, returns a float value that is calculated using 
 Based on the input, converts the string to a valid SQL name. If the name is of valid type, it only returns the input.  
   
 Class Attributes:  
-budgetDatabaseHelper theHelper = a Database helper that contains the connection to the database we read and write to.  
+* budgetDatabaseHelper theHelper:  
+a Database helper that contains the connection to the database we read and write to.  
 
-SQLiteDatabase theDatabase = the actual database.  
+* SQLiteDatabase theDatabase:  
+the actual database.  
 
