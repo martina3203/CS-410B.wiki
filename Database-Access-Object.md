@@ -1,0 +1,1 @@
+The Database Access Object is used to access the database within the application.
