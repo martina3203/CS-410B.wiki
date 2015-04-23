@@ -9,14 +9,15 @@ public void onCreate(SQLiteDatabase database) - executes the database creation s
 public void onUpgrade(SQLiteDatabase database,int oldVersion,int newVersion) - Upgrades the database. Currently not in use.
 
 Class Attributes:
-* public static final String BUDGET_TABLE_NAME
-* public static final String COLUMN_ID
-* public static final String COLUMN_BUDGET_NAME
-* public static final String COLUMN_BUDGET_LIMIT
-* private static final String DATABASE_NAME
-* private static final int DATABASE_VERSION
-* public static final String COLUMN_EXPENSE_NAME
-* public static final String COLUMN_EXPENSE_PRIORITY
-* public static final String COLUMN_EXPENSE_COST
-* public static final String COLUMN_EXPENSE_MAX_COST
-* public static final String COLUMN_EXPENSE_AISLE_NUMBER
+
+* public static final String BUDGET_TABLE_NAME: This is the name of the main budget table.
+* public static final String COLUMN_ID: This is the name of the ID Column for both budgets and expenses.
+* public static final String COLUMN_BUDGET_NAME: This is the name of the Name Column for Budgets.
+* public static final String COLUMN_BUDGET_LIMIT: This is the name of the Budget Limit Column for Budgets.
+* private static final String DATABASE_NAME: This is the file name for the database.
+* private static final int DATABASE_VERSION: This is the version number of the database.
+* public static final String COLUMN_EXPENSE_NAME: This is the name of the Name Column for Expenses.
+* public static final String COLUMN_EXPENSE_PRIORITY: This is the name of the Expense Priority column.
+* public static final String COLUMN_EXPENSE_COST: This is the name of the Expense Cost column.
+* public static final String COLUMN_EXPENSE_MAX_COST: This is the name of the Max Expense Cost column.
+* public static final String COLUMN_EXPENSE_AISLE_NUMBER: This is the name of the Aisle Number column.
