@@ -27,11 +27,32 @@ Returns a budget object containing information from the table based on ID parame
 * public ArrayList<Budget> findAllBudgets():  
 Returns an ArrayList of all of the Budget entries within the Budget Table.  
   
-* public long insertExpense(Expense theExpense, String budgetName)
+* public long insertExpense(Expense theExpense, String budgetName):
 Based on the budgetName, insert an eexpense in the corresponding expense table. If the budgetName is of an invalid syntax for SQL, convertToSQLTableName will return a valid name. Returns a long value which is the ID within the table.
   
-* public void updateExpense(Expense theExpense, String budgetName)
+* public void updateExpense(Expense theExpense, String budgetName):
 Based on the budgetName, update an existing expense in the corresponding expense table. If the budgetName is of an invalid syntax for SQL, convertToSQLTableName will return a valid name.  
   
-* public void 
+* public void addExpenseTable(String newTableName):
+Adds an expense table that should correspond to a budget name. If the newTableName is of an invalid syntax for SQL, convertToSQLTableName will return a valid name.  
+  
+* public void removeExpenseTable(String budgetName)
+Upon the deletion of a budget, this is called to remove the corresponding table. If the budgetName is of an invalid syntax for SQL, convertToSQLTableName will return a valid name.
+  
+* public Expense findExpense(long ID, String budgetName)
+Based on the Expense ID and budgetName, returns an expense object.
+
+* public ArrayList<Expense> findAllExpenses(String theExpenseTable)
+Based on the expense table name, returns all Expenses as an expense objects within an ArrayList.
+  
+* public float findTotalCost(String theExpenseTable)
+Based on the expense table name, returns a float value that is calculated using the Expense Cost value in all the entries.  
+  
+* public String convertToSQLTableName(String input)
+Based on the input, converts the string to a valid SQL name. If the name is of valid type, it only returns the input.  
+  
+Class Attributes:  
+budgetDatabaseHelper theHelper = a Database helper that contains the connection to the database we read and write to.  
+
+SQLiteDatabase theDatabase = the actual database.  
 
