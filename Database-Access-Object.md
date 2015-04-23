@@ -27,5 +27,11 @@ Returns a budget object containing information from the table based on ID parame
 * public ArrayList<Budget> findAllBudgets():  
 Returns an ArrayList of all of the Budget entries within the Budget Table.  
   
-* public
+* public long insertExpense(Expense theExpense, String budgetName)
+Based on the budgetName, insert an eexpense in the corresponding expense table. If the budgetName is of an invalid syntax for SQL, convertToSQLTableName will return a valid name. Returns a long value which is the ID within the table.
+  
+* public void updateExpense(Expense theExpense, String budgetName)
+Based on the budgetName, update an existing expense in the corresponding expense table. If the budgetName is of an invalid syntax for SQL, convertToSQLTableName will return a valid name.  
+  
+* public void 
 
