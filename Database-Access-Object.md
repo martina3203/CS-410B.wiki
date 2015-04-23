@@ -3,6 +3,7 @@ The Database Access Object is used to access the database within the application
 Within the database, there is one central table that holds all of our budgets. Whenever a budget is added to the database, a expense table of the same name is added to the Database. When expenses are added to a corresponding budget, they are added to the corresponding expense table. If the expense name has invalid characters, the function convertoSQLTableName is called and returns a valid string that will serve as the table name.
 
 Class Methods:
+//These are all Budget Methods
 * Standard Constructor(Context):    
 Initializes the Database Helper  
   
@@ -23,5 +24,6 @@ Returns a budget object containing information from the table based on ID parame
   
 * public ArrayList<Budget> findAllBudgets():  
 Returns an ArrayList of all of the Budget entries within the Budget Table.  
-
+  
+//These are all Expense methods.
 
