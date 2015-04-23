@@ -1,1 +1,1 @@
-The Database Access Object is used to access the database within the application.
+The Database Access Object is used to access the database within the application. This class contains a [Database Helper] (
