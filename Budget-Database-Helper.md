@@ -10,8 +10,8 @@ public void onUpgrade(SQLiteDatabase database,int oldVersion,int newVersion) - U
 
 Class Attributes:
 
-* public static final String BUDGET_TABLE_NAME:
-    This is the name of the main budget table.
+* public static final String BUDGET_TABLE_NAME:    
+This is the name of the main budget table.
 * public static final String COLUMN_ID: This is the name of the ID Column for both budgets and expenses.
 * public static final String COLUMN_BUDGET_NAME: This is the name of the Name Column for Budgets.
 * public static final String COLUMN_BUDGET_LIMIT: This is the name of the Budget Limit Column for Budgets.
