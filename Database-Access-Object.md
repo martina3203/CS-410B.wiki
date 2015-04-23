@@ -1,1 +1,3 @@
-The Database Access Object is used to access the database within the application. This class contains a [Database Helper] (
+The Database Access Object is used to access the database within the application. This class contains a [Database Helper] (https://github.com/martina3203/CS-410B/wiki/Budget-Database-Helper) which holds the connection to the Database. The Database Access Object contains the methods that allow for insertions, removals, and queries within the SQLite Database. Each database is stored locally on the device.  
+
+Within the database, there is one central table that holds all of our budgets. Whenever a budget is added to the database, a expense table of the same name is added to the Database. When expenses are added to a corresponding budget, they are added to the corresponding expense table. If the expense name has invalid characters, the function convertoSQLTableName is called and returns a valid string that will serve as the table name.
