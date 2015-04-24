@@ -6,7 +6,7 @@ Attributes:
 * addButton - Button.  Pressed when user wants to add a new budget.
 * newBudgetNameTextEdit - EditText.  This is where the user specifies the budget name.
 * newBudgetTotalTextEdit - EditText.  This is where the user specifies the budget amount.
-* theDatabase - DatabaseAcdess.  Used to access the database.
+* theDatabase - DatabaseAccessObject.  Used to access the database.
 * currencyFormat - NumberFormat.  
 * builder - AlertDialog.Builder.  Used to build dialog boxes.
 
