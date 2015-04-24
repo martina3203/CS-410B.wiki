@@ -6,7 +6,7 @@ Attributes:
 * aisleBox - TextView.  Displays aisle number of the expense.
 * currentCostBox - TextView.  Displays current cost of the expense.
 * maxCostBox - TextView.  Displays max cost of the expense. 
-* theDatabase - Database Access.  Allows access to the database.
+* theDatabase - DatabaseAccessObject.  Allows access to the database.
 * builder - AlertDialog.Builder.  Used to display dialog boxes.
 
 Functions:
