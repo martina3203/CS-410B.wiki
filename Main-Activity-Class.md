@@ -3,7 +3,7 @@ This class displays the list of budgets that the user has made (or none if there
 Attributes:
 * budgetAddButton = Button.  Use to register when user wants to add new item
 * budgetListView = ListView.  Shows the list of budgets.
-* theDatabase = databaseAccess.  Allows access to the database.
+* theDatabase = DatabaseAccessObject.  Allows access to the database.
 * BACKGROUND_COLOR = String.  Holds the color code for the background color.
 * listItems = Arraylist. Contains all budgets that are in the database.
 * theAdapter = Array Adapter. Used to display listItems contents onto budgetListView.
