@@ -14,7 +14,7 @@ Attributes:
 * editItemButton - Button.  Pressed to finalize the editing of an item.
 * currentBudget - Budget.  Budget that the current expense is in.
 * currentExpense - Expense.  Expense that is being edited.
-* theDatabase - DatabaseAccess.  Allows access to the database.
+* theDatabase - DatabaseAccessObject.  Allows access to the database.
 * dropdown - Spinner.  Dropdown list to choose priority value.
 * selectedSpinner - String.  Holds selected value from dropdown list.
 * builder - AlertDialog.Builder.  Used to build dialog boxes.
