@@ -13,7 +13,7 @@ Attributes:
 * newItemMaxCostTextEdit - EditText.  Field where user inputs max cost.
 * addItemButton - Button.  Pressed when user wants to add the new expense.
 * currentBudget - Budget.  The budget that the new expense will be added to.
-* theDatabase - DatabaseAccess.  Used to access the database.
+* theDatabase - DatabaseAccessObject.  Used to access the database.
 * dropdown - Spinner.  Dropdown menu to choose priority.
 * selectedSpinner - String.  Holds selected value from dropdown menu.
 * values - String Array.  Holds values to display in the dropdown priority menu.
