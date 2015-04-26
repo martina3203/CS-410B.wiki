@@ -15,8 +15,10 @@ Attributes:
 * currentBudget - Budget.  The budget that the new expense will be added to.
 * theDatabase - DatabaseAccessObject.  Used to access the database.
 * dropdown - Spinner.  Dropdown menu to choose priority.
+* frequencyDropdown - Spinner. Dropdown menu to choose frequency.
 * selectedSpinner - String.  Holds selected value from dropdown menu.
 * values - String Array.  Holds values to display in the dropdown priority menu.
+* frequencyValues - String Array.  Holds values to display in the dropdown frequency menu.
 * builder - AlertDialog.Builder.  Used to set up dialog boxes.
 
 Functions:
@@ -24,5 +26,6 @@ Functions:
 * public void onAddItemClick(View view) - Calls addExpense() if all fields are filled.
 * public void onPriceClick(View view) - Searches Amazon for the item specified in newItemNameTextEdit.  Fails if newItemNameTextEdit is empty.
 * private void findPriorityChoice() - Gets the selected value from the dropdown menu.
+* private void findFrequencyChoice() - Gets the selected value from the frequencyDropdown menu.
 * public void addExpense() - Adds new expense to database using values specified in edit texts.
 * public void overbudgetAlert() - Displays dialog box telling the user they are going overbudget if the new item will cause them to go overbudget.
