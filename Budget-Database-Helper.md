@@ -12,7 +12,7 @@ Class Attributes:
 
 * public static final String BUDGET_TABLE_NAME:    
 This is the name of the main budget table.
-* public static final String EXPENSE_TABLE_NAME:
+* public static final String EXPENSE_TABLE_NAME:  
 This is the name of the main expense table.
 * public static final String COLUMN_ID:    
 This is the name of the ID Column for both budgets and expenses.
