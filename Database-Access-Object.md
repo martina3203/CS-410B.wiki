@@ -2,7 +2,7 @@ The Database Access Object is used to access the database within the application
 
 Within the database, there is one central table that holds all of our budgets. Any expense are added to an Expense Table which holds a unique identifier that designates what budget it corresponds to.
 
-**Class Methods:  **
+**Class Methods:**
 * Standard Constructor(Context):    
 Initializes the Database Helper  
   
