@@ -5,13 +5,15 @@ This class inherits from SQLiteOpenHelper and functions in the creation and upgr
 
 Class Methods:
 Default Constructor
-public void onCreate(SQLiteDatabase database) - executes the database creation statement on first run
+public void onCreate(SQLiteDatabase database) - executes the database creation statement on first run.
 public void onUpgrade(SQLiteDatabase database,int oldVersion,int newVersion) - Upgrades the database. Currently not in use.
 
 Class Attributes:
 
 * public static final String BUDGET_TABLE_NAME:    
 This is the name of the main budget table.
+* public static final String EXPENSE_TABLE_NAME:
+This is the name of the main expense table.
 * public static final String COLUMN_ID:    
 This is the name of the ID Column for both budgets and expenses.
 * public static final String COLUMN_BUDGET_NAME:    
@@ -32,3 +34,5 @@ This is the name of the Expense Cost column.
 This is the name of the Max Expense Cost column.
 * public static final String COLUMN_EXPENSE_AISLE_NUMBER:    
 This is the name of the Aisle Number column.
+* public static final String COLUMN_EXPENSE_BUDGET_ID:  
+This is the name of the Budget ID Column.
