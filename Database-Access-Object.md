@@ -42,7 +42,7 @@ Based on the expense table name, returns all Expenses as an expense objects with
 * public float findTotalCost(String theExpenseTable)
 Based on the expense table name, returns a float value that is calculated using the Expense Cost value in all the entries.  
   
-**Class Attributes:  **
+**Class Attributes:**  
 * budgetDatabaseHelper theHelper:  
 A Database helper that contains the connection to the database we read and write to.  
 
