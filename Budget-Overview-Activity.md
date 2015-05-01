@@ -23,5 +23,5 @@ Functions:
 * private void registerClick() - Registers what item in the list is clicked on. Also handles highlighting of the items.
 * protected void onActivityResult(int requestCode,int resultCode, Intent returnedIntent)
 * private void setUpProgressBar() - Sets up the progress bar as well as the TextViews showing how much money is used and how much is left.
-* public boolean onCreateOptionsMenu(Menu menu)
-* public boolean onOptionsItemSelected(MenuItem item)
+* public boolean onOptionsItemSelected(MenuItem item) - Overrides back button.
+* public void onBackPressed() - Overrides back button to go to the budget list
