@@ -20,6 +20,7 @@ Attributes:
 * values - String Array.  Holds values to display in the dropdown priority menu.
 * frequencyValues - String Array.  Holds values to display in the dropdown frequency menu.
 * builder - AlertDialog.Builder.  Used to set up dialog boxes.
+* warningShown - Boolean.  Shows whether the maxCost > currentCost warning has already been displayed.
 
 Functions:
 * protected void onCreate(Bundle savedInstanceState) - Initializes the activity and sets the UI.
