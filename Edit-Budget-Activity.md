@@ -11,3 +11,5 @@ Attributes:
 * currentBudget - Budget.  The budget being accessed.
 
 Methods:
+protected void onCreate(Bundle savedInstanceState) - Initializes the activity and sets the UI.
+public void onFinishClick(View view) - Updates the budget being accessed with the new values from edit texts.
